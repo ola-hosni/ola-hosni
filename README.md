@@ -4,7 +4,6 @@
 
 ### What I do
 
-- **Microservices architecture.** Design services, service-to-service communication and authentication (Sanctum, token verification), and refactor or consolidate services as systems grow.
 - **APIs.** RESTful and GraphQL APIs with clear validation, error handling and consistent responses.
 - **Third-party integrations.** Connecting external provider APIs and CRMs, mapping their data and handling their errors and edge cases.
 - **Business logic.** Pricing, multi-currency, billing, inventory, role-based access and reporting.
