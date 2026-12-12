@@ -1,6 +1,6 @@
 # Hi, I'm Ola 👋
 
-**Backend Engineer** specializing in **PHP & Laravel**. I design and build microservices and RESTful / GraphQL APIs, integrate third-party APIs, and turn complex business rules into clean, tested backend code.
+I'm **Backend Engineer**, design and build microservices and RESTful / GraphQL APIs, integrate third-party APIs, and turn complex business rules into clean, tested backend code.
 
 ### What I do
 
